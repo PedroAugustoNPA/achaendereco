@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Consulta de Endereço</title>
+
+    <link rel="stylesheet" href="source.css">
+</head>
+
+<body>
+
+    <main>
+
+        <h1>Consulta de Endereço</h1>
+
+        
+        <div>
+            <button id="btnCep">Buscar por CEP</button>
+            <button id="btnEndereco">Buscar por Endereço</button>
+        </div>
+
+
+        
+        <section id="busca-cep">
+
+            <h2>Buscar por CEP</h2>
+
+            <label for="cep">CEP:</label>
+
+            <input
+                type="text"
+                id="cep"
+                name="cep"
+                placeholder="Ex: 90000-000"
+            >
+
+            <button id="buscar-cep">Buscar</button>
+
+        </section>
+
+
+        
+        <section id="busca-endereco">
+
+            <h2>Buscar por Endereço</h2>
+
+            <label for="uf">UF:</label>
+
+            <input
+                type="text"
+                id="uf"
+                name="uf"
+                placeholder="Ex: RS"
+            >
+
+
+            <label for="cidade">Cidade:</label>
+
+            <input
+                type="text"
+                id="cidade"
+                name="cidade"
+                placeholder="Ex: Porto Alegre"
+            >
+
+
+            <label for="logradouro">Logradouro:</label>
+
+            <input
+                type="text"
+                id="logradouro"
+                name="logradouro"
+                placeholder="Ex: Avenida Ipiranga"
+            >
+
+            <button id="buscar-endereco">Buscar</button>
+
+        </section>
+
+
+        
+        <section id="resultado">
+
+            <h2>Resultado</h2>
+
+            <div id="lista-enderecos">
+                
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
